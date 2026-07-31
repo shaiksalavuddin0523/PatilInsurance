@@ -54,6 +54,9 @@ export default function Hero() {
 
   return (
     <section className="hero on-dark">
+      <div className="hero-banner" style={{ background: '#0E1129', color: '#FFFFFF', borderLeft: '3px solid #3A55E6', borderBottom: '1px solid rgba(255,255,255,0.08)', textAlign: 'center', fontWeight: 600, padding: '12px 20px', fontSize: 14, letterSpacing: '0.03em', width: '100%', position: 'relative', zIndex: 4 }}>
+        Diwali Special: 20% off all insurance plans until November 15
+      </div>
       <div className="hero-particles" aria-hidden="true">
         <span className="particle p1"></span>
         <span className="particle p2"></span>
